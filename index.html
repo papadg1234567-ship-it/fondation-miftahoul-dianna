@@ -1,0 +1,1659 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Site officiel de la Fondation Miftahoul Diannah">
+
+    <meta name="theme-color" content="#111111">
+
+    <title>Fondation Miftahoul Diannah</title>
+
+
+    <style>
+
+        /* =========================================
+           RESET
+        ========================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+
+        /* =========================================
+           VARIABLES
+        ========================================= */
+
+        :root {
+            --or: #f5c400;
+            --or-clair: #ffd83d;
+            --noir: #111111;
+            --noir-profond: #050505;
+            --blanc: #ffffff;
+            --gris: #f5f5f5;
+        }
+
+
+        /* =========================================
+           BODY
+        ========================================= */
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--gris);
+            color: #222;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+
+        /* =========================================
+           CONTAINER
+        ========================================= */
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+
+        /* =========================================
+           ACCUEIL
+        ========================================= */
+
+        header {
+            min-height: 90vh;
+
+            background:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.48),
+                    rgba(0, 0, 0, 0.75)
+                ),
+                url("mosquee.jpeg");
+
+            background-size: cover;
+            background-position: center center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            color: white;
+
+            padding: 50px 20px;
+
+            position: relative;
+
+            overflow: hidden;
+
+            animation: fondAccueil 10s ease-out forwards;
+        }
+
+
+        /* =========================================
+           ANIMATION ARRIÈRE-PLAN
+        ========================================= */
+
+        @keyframes fondAccueil {
+
+            0% {
+                background-size: 100%;
+            }
+
+            100% {
+                background-size: 110%;
+            }
+        }
+
+
+        /* =========================================
+           CONTENU ACCUEIL
+        ========================================= */
+
+        .header-content {
+            max-width: 1000px;
+            position: relative;
+            z-index: 2;
+        }
+
+
+        /* =========================================
+           LOGO ACCUEIL
+        ========================================= */
+
+        .hero-logo {
+            width: 125px;
+            height: 125px;
+
+            object-fit: cover;
+
+            border-radius: 50%;
+
+            border: 3px solid var(--or);
+
+            box-shadow:
+                0 0 15px rgba(245, 196, 0, 0.7),
+                0 0 35px rgba(245, 196, 0, 0.35);
+
+            margin-bottom: 25px;
+
+            animation:
+                logoApparition 1.4s ease-out,
+                logoFlottement 4s ease-in-out 2s infinite;
+        }
+
+
+        @keyframes logoApparition {
+
+            0% {
+                opacity: 0;
+                transform:
+                    translateY(-80px)
+                    scale(0.5)
+                    rotate(-10deg);
+            }
+
+            100% {
+                opacity: 1;
+                transform:
+                    translateY(0)
+                    scale(1)
+                    rotate(0);
+            }
+        }
+
+
+        @keyframes logoFlottement {
+
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-8px);
+            }
+        }
+
+
+        /* =========================================
+           TITRE
+        ========================================= */
+
+        header h1 {
+
+            font-size: 58px;
+
+            line-height: 1.15;
+
+            color: var(--or);
+
+            margin-bottom: 20px;
+
+            text-shadow:
+                2px 3px 8px #000;
+
+            animation:
+                titreApparition 1.5s ease-out;
+        }
+
+
+        @keyframes titreApparition {
+
+            0% {
+                opacity: 0;
+                transform:
+                    translateY(-70px);
+                letter-spacing: 15px;
+            }
+
+            100% {
+                opacity: 1;
+                transform:
+                    translateY(0);
+                letter-spacing: normal;
+            }
+        }
+
+
+        /* =========================================
+           SOUS-TITRE
+        ========================================= */
+
+        header p {
+
+            font-size: 22px;
+
+            letter-spacing: 3px;
+
+            margin-bottom: 35px;
+
+            color: white;
+
+            text-shadow:
+                2px 2px 7px #000;
+
+            animation:
+                texteApparition 2s ease-out;
+        }
+
+
+        @keyframes texteApparition {
+
+            0% {
+                opacity: 0;
+                transform:
+                    translateX(-80px);
+            }
+
+            100% {
+                opacity: 1;
+                transform:
+                    translateX(0);
+            }
+        }
+
+
+        /* =========================================
+           BOUTON PRINCIPAL
+        ========================================= */
+
+        .btn {
+
+            display: inline-block;
+
+            background: var(--or);
+
+            color: #111;
+
+            padding:
+                16px 32px;
+
+            border-radius: 50px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            font-size: 17px;
+
+            transition: 0.3s;
+
+            box-shadow:
+                0 6px 20px
+                rgba(0, 0, 0, 0.4);
+
+            animation:
+                boutonApparition 2.5s ease-out,
+                boutonLumiere 2.5s ease-in-out 3s infinite;
+        }
+
+
+        @keyframes boutonApparition {
+
+            0% {
+                opacity: 0;
+                transform:
+                    translateY(60px)
+                    scale(0.7);
+            }
+
+            70% {
+                transform:
+                    translateY(-8px)
+                    scale(1.05);
+            }
+
+            100% {
+                opacity: 1;
+                transform:
+                    translateY(0)
+                    scale(1);
+            }
+        }
+
+
+        @keyframes boutonLumiere {
+
+            0%, 100% {
+                box-shadow:
+                    0 5px 15px
+                    rgba(245, 196, 0, 0.2);
+            }
+
+            50% {
+                box-shadow:
+                    0 0 30px
+                    rgba(245, 196, 0, 0.8);
+            }
+        }
+
+
+        .btn:hover {
+
+            background: white;
+
+            transform:
+                translateY(-5px)
+                scale(1.05);
+        }
+
+
+        /* =========================================
+           NAVIGATION
+        ========================================= */
+
+        nav {
+
+            background: rgba(17, 17, 17, 0.98);
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+            box-shadow:
+                0 3px 15px
+                rgba(0, 0, 0, 0.4);
+        }
+
+
+        nav .container {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+        }
+
+
+        /* =========================================
+           LOGO NAVIGATION
+        ========================================= */
+
+        .logo {
+
+            display: flex;
+
+            align-items: center;
+
+            margin-right: 20px;
+        }
+
+
+        .logo img {
+
+            width: 65px;
+
+            height: 65px;
+
+            object-fit: cover;
+
+            border-radius: 50%;
+
+            border:
+                2px solid var(--or);
+
+            box-shadow:
+                0 0 12px
+                rgba(245, 196, 0, 0.5);
+
+            transition: 0.3s;
+        }
+
+
+        .logo img:hover {
+
+            transform:
+                scale(1.08)
+                rotate(3deg);
+        }
+
+
+        /* =========================================
+           LIENS NAVIGATION
+        ========================================= */
+
+        nav a {
+
+            color: white;
+
+            text-decoration: none;
+
+            padding:
+                20px 18px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+
+        nav a:hover {
+
+            background: var(--or);
+
+            color: #111;
+        }
+
+
+        /* =========================================
+           SECTIONS
+        ========================================= */
+
+        section {
+
+            padding:
+                80px 20px;
+        }
+
+
+        section h2 {
+
+            text-align: center;
+
+            font-size: 40px;
+
+            margin-bottom: 40px;
+
+            color: #111;
+        }
+
+
+        section h2::after {
+
+            content: "";
+
+            display: block;
+
+            width: 80px;
+
+            height: 5px;
+
+            background: var(--or);
+
+            margin:
+                15px auto;
+
+            border-radius: 5px;
+        }
+
+
+        /* =========================================
+           PRESENTATION
+        ========================================= */
+
+        .presentation {
+
+            background: white;
+        }
+
+
+        .presentation-text {
+
+            max-width: 900px;
+
+            margin: auto;
+
+            text-align: center;
+
+            font-size: 18px;
+        }
+
+
+        .presentation-text strong {
+
+            color: #b58d00;
+        }
+
+
+        /* =========================================
+           VALEURS
+        ========================================= */
+
+        .valeurs {
+
+            background: var(--gris);
+        }
+
+
+        .valeurs-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 25px;
+        }
+
+
+        .valeur {
+
+            background: var(--noir);
+
+            color: white;
+
+            padding:
+                35px 20px;
+
+            text-align: center;
+
+            border-radius: 15px;
+
+            transition: 0.4s;
+
+            box-shadow:
+                0 7px 18px
+                rgba(0, 0, 0, 0.18);
+        }
+
+
+        .valeur:hover {
+
+            transform:
+                translateY(-10px);
+
+            box-shadow:
+                0 15px 30px
+                rgba(0, 0, 0, 0.3);
+        }
+
+
+        .valeur h3 {
+
+            color: var(--or);
+
+            margin-bottom: 15px;
+
+            font-size: 22px;
+        }
+
+
+        /* =========================================
+           EVENEMENTS
+        ========================================= */
+
+        .evenements {
+
+            background: white;
+        }
+
+
+        .events-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 25px;
+        }
+
+
+        .event {
+
+            background: var(--noir);
+
+            color: white;
+
+            padding: 30px;
+
+            border-left:
+                6px solid var(--or);
+
+            border-radius: 10px;
+
+            transition: 0.4s;
+
+            box-shadow:
+                0 7px 18px
+                rgba(0, 0, 0, 0.15);
+        }
+
+
+        .event:hover {
+
+            transform:
+                translateY(-8px);
+
+            box-shadow:
+                0 15px 30px
+                rgba(0, 0, 0, 0.3);
+        }
+
+
+        .event h3 {
+
+            color: var(--or);
+
+            margin-bottom: 10px;
+
+            font-size: 24px;
+        }
+
+
+        /* =========================================
+           GALERIE
+        ========================================= */
+
+        .galerie {
+
+            background: var(--gris);
+        }
+
+
+        .galerie-intro {
+
+            text-align: center;
+
+            margin-top: -20px;
+
+            margin-bottom: 40px;
+
+            font-size: 18px;
+
+            color: #555;
+        }
+
+
+        .galerie-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 30px;
+        }
+
+
+        .photo-card {
+
+            background: var(--noir);
+
+            border-radius: 15px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 8px 20px
+                rgba(0, 0, 0, 0.25);
+
+            transition: 0.4s;
+        }
+
+
+        .photo-card:hover {
+
+            transform:
+                translateY(-8px);
+
+            box-shadow:
+                0 15px 30px
+                rgba(0, 0, 0, 0.35);
+        }
+
+
+        .photo-card img {
+
+            width: 100%;
+
+            height: 400px;
+
+            object-fit: cover;
+
+            display: block;
+
+            transition: 0.5s;
+        }
+
+
+        .photo-card:hover img {
+
+            transform:
+                scale(1.04);
+        }
+
+
+        .photo-text {
+
+            padding: 20px;
+
+            text-align: center;
+        }
+
+
+        .photo-text h3 {
+
+            color: var(--or);
+
+            font-size: 22px;
+
+            margin-bottom: 8px;
+        }
+
+
+        .photo-text p {
+
+            color: white;
+        }
+
+
+        /* =========================================
+           CONTACT
+        ========================================= */
+
+        .contact {
+
+            background: var(--noir);
+
+            color: white;
+
+            text-align: center;
+        }
+
+
+        .contact h2 {
+
+            color: white;
+        }
+
+
+        .contact p {
+
+            font-size: 18px;
+
+            margin: 12px 0;
+        }
+
+
+        .contact strong {
+
+            color: var(--or);
+        }
+
+
+        /* =========================================
+           BOUTON WHATSAPP
+        ========================================= */
+
+        .whatsapp {
+
+            position: fixed;
+
+            right: 25px;
+
+            bottom: 25px;
+
+            background: #25D366;
+
+            color: white;
+
+            padding:
+                14px 20px;
+
+            border-radius: 50px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            z-index: 2000;
+
+            box-shadow:
+                0 5px 15px
+                rgba(0, 0, 0, 0.3);
+
+            transition: 0.3s;
+        }
+
+
+        .whatsapp:hover {
+
+            transform:
+                scale(1.08);
+
+            background: #20b957;
+        }
+
+
+        /* =========================================
+           RETOUR EN HAUT
+        ========================================= */
+
+        .top {
+
+            position: fixed;
+
+            left: 25px;
+
+            bottom: 25px;
+
+            width: 45px;
+
+            height: 45px;
+
+            background: var(--or);
+
+            color: #111;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            border-radius: 50%;
+
+            text-decoration: none;
+
+            font-size: 23px;
+
+            font-weight: bold;
+
+            z-index: 2000;
+
+            box-shadow:
+                0 5px 15px
+                rgba(0, 0, 0, 0.3);
+
+            transition: 0.3s;
+        }
+
+
+        .top:hover {
+
+            background: white;
+
+            transform:
+                translateY(-4px);
+        }
+
+
+        /* =========================================
+           FOOTER
+        ========================================= */
+
+        footer {
+
+            background: #000;
+
+            color: white;
+
+            text-align: center;
+
+            padding:
+                25px 20px;
+        }
+
+
+        footer span {
+
+            color: var(--or);
+
+            font-weight: bold;
+        }
+
+
+        /* =========================================
+           RESPONSIVE TABLETTE
+        ========================================= */
+
+        @media (max-width: 900px) {
+
+            header h1 {
+
+                font-size: 45px;
+            }
+
+
+            .valeurs-grid {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+        }
+
+
+        /* =========================================
+           RESPONSIVE MOBILE
+        ========================================= */
+
+        @media (max-width: 650px) {
+
+            header {
+
+                min-height: 80vh;
+
+                background-position:
+                    center center;
+            }
+
+
+            header h1 {
+
+                font-size: 32px;
+
+                line-height: 1.2;
+            }
+
+
+            header p {
+
+                font-size: 16px;
+
+                letter-spacing: 1px;
+            }
+
+
+            .hero-logo {
+
+                width: 100px;
+
+                height: 100px;
+            }
+
+
+            nav .container {
+
+                flex-direction: row;
+            }
+
+
+            .logo {
+
+                width: 100%;
+
+                justify-content: center;
+
+                margin:
+                    8px 0;
+            }
+
+
+            .logo img {
+
+                width: 58px;
+
+                height: 58px;
+            }
+
+
+            nav a {
+
+                padding:
+                    11px 8px;
+
+                font-size: 12px;
+            }
+
+
+            section {
+
+                padding:
+                    60px 15px;
+            }
+
+
+            section h2 {
+
+                font-size: 30px;
+            }
+
+
+            .valeurs-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .events-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .galerie-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .photo-card img {
+
+                height: 350px;
+            }
+
+
+            .whatsapp {
+
+                right: 15px;
+
+                bottom: 15px;
+
+                padding:
+                    12px 16px;
+
+                font-size: 13px;
+            }
+
+
+            .top {
+
+                left: 15px;
+
+                bottom: 15px;
+
+                width: 40px;
+
+                height: 40px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body id="accueil">
+
+
+    <!-- =========================================
+         ACCUEIL
+    ========================================= -->
+
+    <header>
+
+        <div class="header-content">
+
+
+            <!-- LOGO -->
+
+            <img
+                src="logo.jpeg"
+                alt="Logo Fondation Miftahoul Diannah"
+                class="hero-logo">
+
+
+            <!-- TITRE -->
+
+            <h1>
+                Fondation Miftahoul Diannah
+            </h1>
+
+
+            <!-- SLOGAN -->
+
+            <p>
+                Éducation
+                •
+                Solidarité
+                •
+                Fraternité
+                •
+                Spiritualité
+            </p>
+
+
+            <!-- BOUTON -->
+
+            <a
+                href="#presentation"
+                class="btn">
+
+                Découvrir la Fondation
+
+            </a>
+
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         NAVIGATION
+    ========================================= -->
+
+    <nav>
+
+        <div class="container">
+
+
+            <div class="logo">
+
+                <img
+                    src="logo.jpeg"
+                    alt="Logo Fondation Miftahoul Diannah">
+
+            </div>
+
+
+            <a href="#accueil">
+                Accueil
+            </a>
+
+
+            <a href="#presentation">
+                Présentation
+            </a>
+
+
+            <a href="#valeurs">
+                Nos valeurs
+            </a>
+
+
+            <a href="#evenements">
+                Événements
+            </a>
+
+
+            <a href="#galerie">
+                Galerie
+            </a>
+
+
+            <a href="#contact">
+                Contact
+            </a>
+
+
+        </div>
+
+    </nav>
+
+
+    <!-- =========================================
+         PRESENTATION
+    ========================================= -->
+
+    <section
+        id="presentation"
+        class="presentation">
+
+        <div class="container">
+
+
+            <h2>
+                Présentation
+            </h2>
+
+
+            <div class="presentation-text">
+
+
+                <p>
+
+                    Bienvenue sur le site officiel
+                    de la Fondation
+                    <strong>
+                        Miftahoul Diannah
+                    </strong>.
+
+                </p>
+
+
+                <br>
+
+
+                <p>
+
+                    Notre fondation œuvre pour
+                    promouvoir l'éducation,
+                    la solidarité, le partage
+                    du savoir et les enseignements
+                    spirituels.
+
+                </p>
+
+
+                <br>
+
+
+                <p>
+
+                    Nous travaillons ensemble
+                    pour renforcer les liens
+                    entre les membres de notre
+                    communauté et encourager
+                    les actions utiles à la société.
+
+                </p>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         VALEURS
+    ========================================= -->
+
+    <section
+        id="valeurs"
+        class="valeurs">
+
+        <div class="container">
+
+
+            <h2>
+                Nos valeurs
+            </h2>
+
+
+            <div class="valeurs-grid">
+
+
+                <div class="valeur">
+
+                    <h3>
+                        Éducation
+                    </h3>
+
+                    <p>
+                        Promouvoir le savoir,
+                        l'apprentissage et
+                        la transmission.
+                    </p>
+
+                </div>
+
+
+                <div class="valeur">
+
+                    <h3>
+                        Solidarité
+                    </h3>
+
+                    <p>
+                        S'entraider et soutenir
+                        les membres de notre
+                        communauté.
+                    </p>
+
+                </div>
+
+
+                <div class="valeur">
+
+                    <h3>
+                        Fraternité
+                    </h3>
+
+                    <p>
+                        Renforcer les liens
+                        et l'unité entre
+                        les membres.
+                    </p>
+
+                </div>
+
+
+                <div class="valeur">
+
+                    <h3>
+                        Spiritualité
+                    </h3>
+
+                    <p>
+                        Encourager les valeurs
+                        spirituelles et
+                        religieuses.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         EVENEMENTS
+    ========================================= -->
+
+    <section
+        id="evenements"
+        class="evenements">
+
+        <div class="container">
+
+
+            <h2>
+                Nos événements
+            </h2>
+
+
+            <div class="events-grid">
+
+
+                <div class="event">
+
+                    <h3>
+                        Journée Khassida
+                    </h3>
+
+                    <p>
+                        Une journée consacrée
+                        à la récitation des
+                        Khassaïdes.
+                    </p>
+
+                </div>
+
+
+                <div class="event">
+
+                    <h3>
+                        Journée Miftahoul Diannah
+                    </h3>
+
+                    <p>
+                        Une journée de rencontre,
+                        de partage et de fraternité
+                        avec la cellule Dakar.
+                    </p>
+
+                </div>
+
+
+                <div class="event">
+
+                    <h3>
+                        Gamou Touba
+                        Keur Serigne Hamza
+                    </h3>
+
+                    <p>
+                        Une célébration en hommage
+                        à Serigne Touba
+                        Khadimou Rassoul.
+                    </p>
+
+                </div>
+
+
+                <div class="event">
+
+                    <h3>
+                        Ziar Serigne Hamza
+                    </h3>
+
+                    <p>
+                        Une visite spirituelle
+                        destinée à renforcer
+                        la foi et les liens
+                        fraternels.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         GALERIE
+    ========================================= -->
+
+    <section
+        id="galerie"
+        class="galerie">
+
+        <div class="container">
+
+
+            <h2>
+                Notre Galerie
+            </h2>
+
+
+            <p class="galerie-intro">
+
+                Découvrez quelques moments
+                de la Fondation
+                Miftahoul Diannah.
+
+            </p>
+
+
+            <div class="galerie-grid">
+
+
+                <!-- PHOTO 1 -->
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo1.jpeg"
+                        alt="Grande journée Khassida">
+
+                    <div class="photo-text">
+
+                        <h3>
+                            Grande journée Khassida
+                        </h3>
+
+                        <p>
+                            Bissub Qacida -
+                            Al-Qur'an & Zikr
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHOTO 2 -->
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo2.jpeg"
+                        alt="Activité de la Fondation">
+
+                    <div class="photo-text">
+
+                        <h3>
+                            Activité de la Fondation
+                        </h3>
+
+                        <p>
+                            Moments de partage
+                            et de spiritualité
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHOTO 3 -->
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo3.jpeg"
+                        alt="Moment spirituel">
+
+                    <div class="photo-text">
+
+                        <h3>
+                            Moment spirituel
+                        </h3>
+
+                        <p>
+                            Fondation
+                            Miftahoul Diannah
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHOTO 4 -->
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo4.jpeg"
+                        alt="Rencontre de la Fondation">
+
+                    <div class="photo-text">
+
+                        <h3>
+                            Rencontre de la Fondation
+                        </h3>
+
+                        <p>
+                            Éducation -
+                            Solidarité -
+                            Fraternité
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         CONTACT
+    ========================================= -->
+
+    <section
+        id="contact"
+        class="contact">
+
+        <div class="container">
+
+
+            <h2>
+                Contact
+            </h2>
+
+
+            <p>
+
+                <strong>
+                    Téléphone :
+                </strong>
+
+                +221 76 495 07 71
+
+            </p>
+
+
+            <p>
+
+                <strong>
+                    Email :
+                </strong>
+
+                fondationmiftahouldiannah@gmail.com
+
+            </p>
+
+
+            <p>
+
+                <strong>
+                    Localisation :
+                </strong>
+
+                Dakar - Sénégal
+
+            </p>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026
+
+            <span>
+                Fondation Miftahoul Diannah
+            </span>
+
+            - Tous droits réservés.
+
+        </p>
+
+    </footer>
+
+
+    <!-- =========================================
+         WHATSAPP
+    ========================================= -->
+
+    <a
+        href="https://wa.me/221764950771"
+        class="whatsapp"
+        target="_blank"
+        rel="noopener">
+
+        WhatsApp
+
+    </a>
+
+
+    <!-- =========================================
+         RETOUR EN HAUT
+    ========================================= -->
+
+    <a
+        href="#accueil"
+        class="top"
+        aria-label="Retour en haut">
+
+        ↑
+
+    </a>
+
+
+</body>
+
+</html>
